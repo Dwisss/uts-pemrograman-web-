@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Pribadi - Dwi Nopita</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS Utama -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER ATAS -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        Dwi<span>Nopita</span>
+      </div>
+      <nav class="nav">
+        <a href="#tentang">Tentang</a>
+        <a href="#pendidikan">Pendidikan</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <button class="print-button" onclick="window.print()">
+        Cetak / Simpan PDF
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO / OPENING -->
+    <section class="hero" id="beranda">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-label">Profil Pribadi</p>
+          <h1 class="hero-title">Dwi Nopita</h1>
+          <p class="hero-subtitle">
+            Mahasiswi Universitas Muhammadiyah Bangka Belitung<br />
+            Menyukai ketenangan, kerapihan, dan ruang yang tidak terlalu ramai.
+          </p>
+        </div>
+
+        <div class="hero-photo-card">
+          <div class="photo-frame">
+            <!-- Ganti "foto.jpg" dengan nama file fotomu -->
+            <img src="foto.jpg" alt="Foto Dwi Nopita" />
+          </div>
+          <p class="photo-caption">
+            “Dalam hening, ada banyak hal yang bisa dipahami lebih dalam.”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN PROFIL & DATA DIRI -->
+    <section class="section" id="tentang">
+      <div class="container layout-two">
+        <div class="card soft-card">
+          <h2>Data Diri</h2>
+          <ul class="info-list">
+            <li>
+              <span class="label">Nama</span>
+              <span class="value">Dwi Nopita</span>
+            </li>
+            <li>
+              <span class="label">Tempat, Tanggal Lahir</span>
+              <span class="value">Koba, 03 Desember 2004</span>
+            </li>
+            <li>
+              <span class="label">Alamat</span>
+              <span class="value">Jalan Gurami 2, Gabek 1</span>
+            </li>
+            <li>
+              <span class="label">Hobi</span>
+              <span class="value">-</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card soft-card">
+          <h2>Sekilas Tentang Saya</h2>
+          <p class="paragraph">
+            Saya adalah seorang mahasiswi yang cenderung pendiam di keramaian,
+            namun fokus ketika diberi tanggung jawab. Saya lebih nyaman bekerja
+            di lingkungan yang tenang dan terstruktur.
+          </p>
+          <p class="paragraph">
+            Saat ini saya menempuh pendidikan di Universitas Muhammadiyah Bangka Belitung
+            dan berusaha mengembangkan diri secara perlahan namun konsisten,
+            baik dalam akademik maupun karakter pribadi.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section class="section" id="pendidikan">
+      <div class="container">
+        <div class="card mid-card">
+          <h2>Riwayat Pendidikan</h2>
+          <ul class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-year">2008 – 2009</div>
+              <div class="timeline-detail">TK Kemala Bhayangkari</div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-year">2009 – 2015</div>
+              <div class="timeline-detail">SD Negeri 62</div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-year">2015 – 2018</div>
+              <div class="timeline-detail">SMP Negeri 7</div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-year">2018 – 2021</div>
+              <div class="timeline-detail">Madrasah Aliyah Darusalam</div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-year">2021 – sekarang</div>
+              <div class="timeline-detail">
+                Universitas Muhammadiyah Bangka Belitung
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="section" id="kontak">
+      <div class="container layout-two">
+        <div class="card soft-card">
+          <h2>Informasi Kontak</h2>
+          <ul class="info-list">
+            <li>
+              <span class="label">Email</span>
+              <a href="mailto:nopitadwi541@gmail.com" class="value link">
+                nopitadwi541@gmail.com
+              </a>
+            </li>
+            <li>
+              <span class="label">Telepon</span>
+              <a href="tel:085378154329" class="value link">
+                085378154329
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="card soft-card">
+          <h2>Catatan Pribadi</h2>
+          <p class="paragraph">
+            Saya percaya bahwa tidak semua hal harus disampaikan dengan suara keras.
+            Terkadang, bekerja dengan tenang, menyimak, dan memahami adalah cara
+            terbaik untuk tetap bermanfaat tanpa harus banyak bicara.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <small>© 2025 · Profil pribadi Dwi Nopita</small>
+    </div>
+  </footer>
+</body>
+</html>
